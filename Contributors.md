@@ -418,6 +418,7 @@ Nick
 - [Brandon Busacker](https://github.com/bwbusacker)
 - [Alwisgabriel] (https://github.com/alwisgabriel)
 - [Vaidehi Kumawat](https://github.com/vkumaw)
+- [Amritanshu](https://github.com/amritanshu2005)
 - [Augustine Chiu](https://github.com/achiu283)
 - [Aaron Stranathan](https://github.com/Aaronstran2015)
 - [Auditore2022](https://github.com/Auditore2022)
